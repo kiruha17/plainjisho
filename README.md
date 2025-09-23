@@ -11,14 +11,15 @@ If you have ample knowledge of basic grammar, kana, and is currently expanding y
 ---
 
 ## Features (planned)
-- Search by kanji, kana, or English gloss (no romaji).
-- Pitch accent display for dictionary headwords (Tokyo standard).
+- Search by kanji, kana, or romaji.
+- Pitch accent display for dictionary headwords (Tokyo dialect).
 - Kanji stroke order animations via KanjiVG.
-- Simple, plain UI — everything you need, nothing you don’t.
+- Simple, plain UI, everything you need, nothing you don’t.
 
 ---
 
 This project’s code is licensed under the MIT License.
 
 Note: dictionary data will include its own licenses (see docs/DATA-SOURCES.md once added).
+
 
